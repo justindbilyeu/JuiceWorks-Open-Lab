@@ -1,9 +1,11 @@
 # What's New (Auto-Updated)
 
-_Window: last 14 days; generated 2026-12-06 22:08 UTC._
+_Window: last 14 days; generated 2026-12-08 03:52 UTC._
 
 ## eMSSC-squared
 
+- 2026-12-07 · [be72f10](https://github.com/justindbilyeu/eMSSC-squared/commit/be72f10bacf847048cf4531d4f727c5f05ea41a1) — chore(docs): sync from justindbilyeu/SunShare-TriSource/docs (@ main)
+- 2026-12-07 · [73060b6](https://github.com/justindbilyeu/eMSSC-squared/commit/73060b68f49e8c63767b917f1c315f842f72d727) — chore(docs): sync from justindbilyeu/SunShare-Connect-Initiative-/docs (@ main)
 - 2026-12-06 · [601444d](https://github.com/justindbilyeu/eMSSC-squared/commit/601444df816a3d8118fd8741030d771ea34e5496) — chore(docs): sync from justindbilyeu/SunShare-TriSource/docs (@ main)
 - 2026-12-06 · [bcd1737](https://github.com/justindbilyeu/eMSSC-squared/commit/bcd173726c9daabaaccf255627a3cdbb0b873d3c) — chore(docs): sync from justindbilyeu/SunShare-Connect-Initiative-/docs (@ main)
 - 2026-12-05 · [f5670c8](https://github.com/justindbilyeu/eMSSC-squared/commit/f5670c8ed5f95e0a6b71290fd75c4bd67b47df0c) — chore(docs): sync from justindbilyeu/SunShare-TriSource/docs (@ main)
@@ -22,5 +24,3 @@ _Window: last 14 days; generated 2026-12-06 22:08 UTC._
 - 2026-11-28 · [58b413c](https://github.com/justindbilyeu/eMSSC-squared/commit/58b413ce3887d81fac2619cd56c4696f48265942) — chore(docs): sync from justindbilyeu/SunShare-Connect-Initiative-/docs (@ main)
 - 2026-11-27 · [b26860e](https://github.com/justindbilyeu/eMSSC-squared/commit/b26860e7f98265543b38d2530ff21e0b94f0cb19) — chore(docs): sync from justindbilyeu/SunShare-TriSource/docs (@ main)
 - 2026-11-27 · [2664c52](https://github.com/justindbilyeu/eMSSC-squared/commit/2664c525e028acdf660f7e6c96890c1b309a7631) — chore(docs): sync from justindbilyeu/SunShare-Connect-Initiative-/docs (@ main)
-- 2026-11-26 · [b635b38](https://github.com/justindbilyeu/eMSSC-squared/commit/b635b387d1819757224d5b4942ecc56e5a13b660) — chore(docs): sync from justindbilyeu/SunShare-TriSource/docs (@ main)
-- 2026-11-26 · [13584f5](https://github.com/justindbilyeu/eMSSC-squared/commit/13584f5428e4b350a085b62f32091a4d18ad3e8a) — chore(docs): sync from justindbilyeu/SunShare-Connect-Initiative-/docs (@ main)
