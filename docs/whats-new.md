@@ -1,6 +1,6 @@
 # What's New (Auto-Updated)
 
-_Window: last 14 days; generated 2026-12-22 20:37 UTC._
+_Window: last 14 days; generated 2026-12-23 20:16 UTC._
 
 ## Phone-Science
 
@@ -10,6 +10,9 @@ _Window: last 14 days; generated 2026-12-22 20:37 UTC._
 
 ## S.A.G.E.
 
+- 2026-12-23 · [941daf1](https://github.com/justindbilyeu/S.A.G.E./commit/941daf1a4aff4a4fd23078038db8a411b2e2e1e4) — Preserve source-pinned audit findings and baseline limitations
+- 2026-12-23 · [a7332ea](https://github.com/justindbilyeu/S.A.G.E./commit/a7332ea63c445a17e690d4b400a2605370d06eda) — Reconcile project state with live collaboration and evidence boundaries
+- 2026-12-23 · [129bf54](https://github.com/justindbilyeu/S.A.G.E./commit/129bf54ab281cd6bf60e9a5e7fce2d695269d392) — Record evidence-linked corrective operating discipline
 - 2026-12-22 · [bf0a8d5](https://github.com/justindbilyeu/S.A.G.E./commit/bf0a8d5bc7fafb86f3919467dbdf534112f76dac) — Preserve SAGE interaction runtime v0.1 and development record
 - 2026-12-20 · [12f171f](https://github.com/justindbilyeu/S.A.G.E./commit/12f171f4259155e0c4689bb2bdcaf0579e68500b) — Consolidate research recovery and experiment direction
 - 2026-12-20 · [18f23f5](https://github.com/justindbilyeu/S.A.G.E./commit/18f23f5f74e0aca431e87beaa4f53c8d978a0832) — Consolidate research recovery and experiment direction
@@ -23,6 +26,8 @@ _Window: last 14 days; generated 2026-12-22 20:37 UTC._
 
 ## eMSSC-squared
 
+- 2026-12-23 · [5f68d11](https://github.com/justindbilyeu/eMSSC-squared/commit/5f68d113b8440870b422190de33a8d5b6a46445f) — chore(docs): sync from justindbilyeu/SunShare-TriSource/docs (@ main)
+- 2026-12-23 · [ac5dd37](https://github.com/justindbilyeu/eMSSC-squared/commit/ac5dd37d018de944d31e0b4898393c32945da37e) — chore(docs): sync from justindbilyeu/SunShare-Connect-Initiative-/docs (@ main)
 - 2026-12-22 · [9a4d078](https://github.com/justindbilyeu/eMSSC-squared/commit/9a4d078036dff3c11aafe1773cf0c97381e767ef) — chore(docs): sync from justindbilyeu/SunShare-TriSource/docs (@ main)
 - 2026-12-22 · [ab2d054](https://github.com/justindbilyeu/eMSSC-squared/commit/ab2d0545d3847216a0c570367449b86c4fd81dbf) — chore(docs): sync from justindbilyeu/SunShare-Connect-Initiative-/docs (@ main)
 - 2026-12-21 · [463fade](https://github.com/justindbilyeu/eMSSC-squared/commit/463fade9fae66a1cd6a53ffc579ac54a85911644) — chore(docs): sync from justindbilyeu/SunShare-TriSource/docs (@ main)
@@ -41,8 +46,6 @@ _Window: last 14 days; generated 2026-12-22 20:37 UTC._
 - 2026-12-16 · [41c81d8](https://github.com/justindbilyeu/eMSSC-squared/commit/41c81d8b2e310c383cf171a72eccd5b94d15aa53) — chore(docs): sync from justindbilyeu/SunShare-Connect-Initiative-/docs (@ main)
 - 2026-12-15 · [db226d6](https://github.com/justindbilyeu/eMSSC-squared/commit/db226d65ede09fa0b61bbe9e1ebb09084aae035c) — chore(docs): sync from justindbilyeu/SunShare-TriSource/docs (@ main)
 - 2026-12-15 · [465c8f8](https://github.com/justindbilyeu/eMSSC-squared/commit/465c8f8544ce95005534a5f2ca9c97cee25538fe) — chore(docs): sync from justindbilyeu/SunShare-Connect-Initiative-/docs (@ main)
-- 2026-12-13 · [fef6b8b](https://github.com/justindbilyeu/eMSSC-squared/commit/fef6b8bce5a7ac51682e3648ebaa02c362753296) — chore(docs): sync from justindbilyeu/SunShare-TriSource/docs (@ main)
-- 2026-12-13 · [d6fd014](https://github.com/justindbilyeu/eMSSC-squared/commit/d6fd014d9f67f44d6b493e07069e6f3e7ffc885f) — chore(docs): sync from justindbilyeu/SunShare-Connect-Initiative-/docs (@ main)
 
 ## justasking
 
